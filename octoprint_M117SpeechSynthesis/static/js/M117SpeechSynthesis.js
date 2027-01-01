@@ -79,9 +79,9 @@ $(function() {
 
     }
 
-    ADDITIONAL_VIEWMODELS.push([
-        M117SpeechSynthesisViewModel,
-        ["settingsViewModel"],
-        ["#settings_plugin_M117SpeechSynthesis_form"]
-    ]);
+	OCTOPRINT_VIEWMODELS.push({
+		construct: M117SpeechSynthesisViewModel,
+		dependencies: ["settingsViewModel"],
+		elements: ["#settings_plugin_M117SpeechSynthesis_form"]
+	});
 });
